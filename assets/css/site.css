@@ -491,6 +491,52 @@ a:hover {
   font-size: 0.92rem;
 }
 
+.museum-player {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.museum-player__stage {
+  position: relative;
+  aspect-ratio: 8 / 5;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--bg-elevated);
+}
+
+.museum-player__stage:fullscreen {
+  border-radius: 0;
+}
+
+.museum-player__stage canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.museum-player__loading {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 0.5rem;
+}
+
+.museum-player__loading[hidden],
+#museum-status:empty {
+  display: none;
+}
+
+#museum-fullscreen {
+  margin-top: 0.75rem;
+}
+
+#museum-fullscreen:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
 .site-footer {
   text-align: center;
   padding: 2rem 1rem;

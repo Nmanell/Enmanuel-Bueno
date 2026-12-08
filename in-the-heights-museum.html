@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Explore the In the Heights Museum in an interactive Unity WebGL build." />
+  <title>In the Heights Museum | Enmanuel Bueno</title>
+  <link rel="shortcut icon" href="TemplateData/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/site.css" />
+</head>
+<body>
+  <div id="site-nav-root"></div>
+  <main class="site-main">
+    <header class="hero">
+      <h1>In the Heights Museum</h1>
+      <p class="hero__lead">Explore the virtual museum in Unity WebGL.</p>
+    </header>
+    <section class="museum-player" aria-label="Interactive museum">
+      <div class="museum-player__stage" id="museum-stage">
+        <canvas id="museum-canvas" width="960" height="600" tabindex="-1" aria-label="In the Heights Museum"></canvas>
+        <div class="museum-player__loading" id="museum-loading">
+          <label for="museum-progress">Loading museum</label>
+          <progress id="museum-progress" max="1" value="0"></progress>
+        </div>
+      </div>
+      <p id="museum-status" role="status"></p>
+      <button class="btn btn--ghost" id="museum-fullscreen" type="button" disabled>Fullscreen</button>
+      <noscript>Enable JavaScript to run the museum.</noscript>
+    </section>
+  </main>
+  <script src="assets/js/nav.js"></script>
+  <script src="assets/js/museum.js"></script>
+</body>
+</html>
