@@ -12,15 +12,15 @@
   <link rel="stylesheet" href="assets/css/site.css" />
 </head>
 <body>
-  <div id="site-nav-root"></div>
-  <main class="site-main">
+  <div id="site-nav-root" data-active="museum"></div>
+  <main class="site-main museum-page">
     <header class="hero">
       <h1>In the Heights Museum</h1>
       <p class="hero__lead">Explore the virtual museum in Unity WebGL.</p>
     </header>
     <section class="museum-player" aria-label="Interactive museum">
       <div class="museum-player__stage" id="museum-stage">
-        <canvas id="museum-canvas" width="960" height="600" tabindex="-1" aria-label="In the Heights Museum"></canvas>
+        <canvas id="museum-canvas" width="1280" height="720" tabindex="-1" aria-label="In the Heights Museum"></canvas>
         <div class="museum-player__loading" id="museum-loading">
           <label for="museum-progress">Loading museum</label>
           <progress id="museum-progress" max="1" value="0"></progress>
